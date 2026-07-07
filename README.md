@@ -6,8 +6,8 @@ grab the same item at the same time. The core challenge is keeping inventory
 **accurate under concurrency**: two people must never be able to reserve the
 same last item.
 
-**Live demo:** _add your deployed link here_
-**Repository:** github.com/InciAbacioglu/mpc-casestudy.
+**Live demo:** https://mpc-casestudy.vercel.app
+**Repository:** https://github.com/InciAbacioglu/mpc-casestudy.
 
 ---
 
