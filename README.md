@@ -7,7 +7,7 @@ grab the same item at the same time. The core challenge is keeping inventory
 same last item.
 
 **Live demo:** _add your deployed link here_
-**Repository:** _add your GitHub link here_
+**Repository:** github.com/InciAbacioglu/mpc-casestudy.
 
 ---
 
